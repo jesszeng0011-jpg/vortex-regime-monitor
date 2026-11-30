@@ -1,5 +1,5 @@
 {
-  "ran_at_sgt": "2026-11-27T08:22:12+08:00",
+  "ran_at_sgt": "2026-11-30T08:27:06+08:00",
   "user_agent": "VortexRegimeMonitor/1.0",
   "ok": [
     "yahoo SPY",
@@ -15,14 +15,39 @@
     "yahoo XLE",
     "yahoo CL=F",
     "yahoo BZ=F",
-    "fred DGS2",
-    "fred BAMLH0A0HYM2",
-    "fred SOFR",
-    "fred ICSA",
-    "fred PAYEMS",
-    "fred CPILFESL",
     "treasury 2y",
     "silicon data index"
   ],
-  "failed": []
+  "failed": [
+    {
+      "id": "fred DGS2",
+      "error": "The read operation timed out",
+      "kept_existing": "True"
+    },
+    {
+      "id": "fred BAMLH0A0HYM2",
+      "error": "The read operation timed out",
+      "kept_existing": "True"
+    },
+    {
+      "id": "fred SOFR",
+      "error": "The read operation timed out",
+      "kept_existing": "True"
+    },
+    {
+      "id": "fred ICSA",
+      "error": "The read operation timed out",
+      "kept_existing": "True"
+    },
+    {
+      "id": "fred PAYEMS",
+      "error": "The read operation timed out",
+      "kept_existing": "True"
+    },
+    {
+      "id": "fred CPILFESL",
+      "error": "The read operation timed out",
+      "kept_existing": "True"
+    }
+  ]
 }
