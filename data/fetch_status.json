@@ -1,5 +1,5 @@
 {
-  "ran_at_sgt": "2026-12-01T08:30:44+08:00",
+  "ran_at_sgt": "2026-12-02T09:18:58+08:00",
   "user_agent": "VortexRegimeMonitor/1.0",
   "ok": [
     "yahoo SPY",
@@ -15,7 +15,6 @@
     "yahoo XLE",
     "yahoo CL=F",
     "yahoo BZ=F",
-    "treasury 2y",
     "silicon data index"
   ],
   "failed": [
@@ -47,6 +46,11 @@
     {
       "id": "fred CPILFESL",
       "error": "The read operation timed out",
+      "kept_existing": "True"
+    },
+    {
+      "id": "treasury 2y",
+      "error": "HTTP Error 404: Not Found",
       "kept_existing": "True"
     }
   ]
